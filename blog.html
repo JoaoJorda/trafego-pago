@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Plas Digital</title>
+    <meta name="description" content="Artigos e Cases sobre Automação e IA">
+    <meta name="theme-color" content="#005af9">
+    <link rel="icon" type="image/webp" href="images/logo.webp">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ["Inter", "sans-serif"] },
+                    colors: { primary: "#005af9", secondary: "#1E40AF", dark: "#0f172a" }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-gray-50 text-neutral-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm py-4 transition-all">
+        <div class="container mx-auto px-6 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="bg-primary p-2 rounded-xl text-white group-hover:scale-105 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <span class="font-bold text-xl tracking-tight text-neutral-900">Plas Digital</span>
+            </a>
+            
+            <a href="index.html" class="text-sm font-bold text-neutral-600 hover:text-primary transition-colors flex items-center gap-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Voltar para Home
+            </a>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white pt-32 pb-20 text-center px-6 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent z-0"></div>
+        <div class="relative z-10 container mx-auto">
+            <span class="text-primary font-bold tracking-wider text-sm uppercase mb-4 block">Conteúdo Exclusivo</span>
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Blog & Insights</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg">Estratégias validadas de Automação, Inteligência Artificial e Escala Comercial.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-20 min-h-screen">
+        <div id="blog-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="col-span-full text-center py-20">
+                <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div>
+                <p class="mt-4 text-gray-500">Carregando artigos...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white py-12 border-t border-neutral-100 text-center">
+        <div class="container mx-auto px-6">
+            <h3 class="text-2xl font-bold text-neutral-900 mb-6">Pronto para escalar?</h3>
+            <button class="bg-primary hover:bg-blue-600 text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all mb-8">
+                Agendar Diagnóstico
+            </button>
+            <p class="text-xs text-neutral-400 mt-8">© 2025 Plas Digital. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "titulo": "Como a IA reduziu o CAC em 40%",
+    "categoria": "Case de Sucesso",
+    "imagem": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "resumo": "Análise detalhada de como agentes de IA otimizaram o orçamento de marketing.",
+    "conteudo": "<h3>O Desafio</h3><p>Muitas empresas sofrem com o aumento constante do Custo de Aquisição de Clientes (CAC) no Meta Ads. A saturação dos públicos e a alta concorrência tornam o leilão cada vez mais caro.</p><h3>A Solução com IA</h3><p>Implementamos agentes de IA para monitorar as campanhas 24/7. Diferente de um gestor humano, a IA consegue analisar milhares de variáveis em tempo real e pausar criativos ruins em questão de minutos, não dias.</p><ul><li><strong>Otimização de Orçamento:</strong> A IA moveu verba para os conjuntos de anúncios com melhor ROAS automaticamente.</li><li><strong>Criação de Variações:</strong> Utilizamos IA generativa para criar 50 variações de copy por semana.</li></ul><h3>Resultados</h3><p>Em 30 dias, o CAC caiu de R$ 45,00 para R$ 27,00, permitindo escalar o orçamento sem perder eficiência.</p>"
+  },
+  {
+    "id": 2,
+    "titulo": "Fim das Planilhas Manuais",
+    "categoria": "Automação",
+    "imagem": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+    "resumo": "Integração WhatsApp + CRM para atualizar leads em tempo real.",
+    "conteudo": "<h3>O Problema da Latência</h3><p>Leads que preenchem formulários no Facebook esperam contato imediato. Estátisticas mostram que a chance de conversão cai 80% após 5 minutos de espera.</p><h3>A Automação</h3><p>Criamos um fluxo onde:</p><ol><li>O lead preenche o formulário no Meta Ads.</li><li>O Zapier captura os dados e envia para o CRM.</li><li>Uma automação de WhatsApp dispara uma mensagem de saudação personalizada imediatamente.</li></ol><h3>Impacto</h3><p>A equipe comercial parou de perder tempo copiando e colando dados de planilhas e focou 100% em vender. A taxa de agendamento de reuniões subiu 35%.</p>"
+  },
+  {
+    "id": 3,
+    "titulo": "R$ 150k em 30 dias: Base Morta",
+    "categoria": "Estratégia",
+    "imagem": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80",
+    "resumo": "Estratégia exata usada para reativar clientes antigos com IA.",
+    "conteudo": "<h3>O Tesouro Escondido</h3><p>Quase toda empresa tem uma lista de leads antigos que não compraram ou clientes inativos. Essa é a 'Base Morta'.</p><h3>A Estratégia de Reativação</h3><p>Não adianta enviar um e-mail genérico. Usamos uma abordagem de 'Oferta Irrecusável' combinada com tráfego pago para Custom Audience (Lista de Clientes).</p><p>Subimos a lista no Facebook e criamos um anúncio específico: 'Sentimos sua falta'. Ao mesmo tempo, uma automação enviou um SMS com um cupom exclusivo.</p><h3>O Resultado</h3><p>Com um investimento de apenas R$ 2.000 em mídia, recuperamos R$ 150.000 em vendas de clientes que já conheciam a marca, mas estavam adormecidos.</p>"
+  },
+  {
+    "id": 4,
+    "titulo": "A Nova Era do Tráfego Pago",
+    "categoria": "Tendências",
+    "imagem": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80",
+    "resumo": "Por que o gestor de tráfego tradicional está perdendo espaço para algoritmos.",
+    "conteudo": "<h3>O Fim da Microgestão</h3><p>Antigamente, o gestor de tráfego precisava segmentar idade, gênero, interesses e comportamentos manualmente. Hoje, o algoritmo do Meta (Advantage+) faz isso melhor que qualquer humano.</p><h3>O Novo Papel do Gestor</h3><p>O gestor de tráfego moderno não é um 'apertador de botões', mas um <strong>Estrategista de Criativos</strong> e um <strong>Analista de Dados</strong>.</p><p>O foco mudou da ferramenta para o marketing. Quem entende de copy, oferta e funil de vendas está dominando o mercado, enquanto quem só sabe configurar pixel está ficando obsoleto.</p>"
+  }
+]
